@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="640" viewBox="0 0 720 640" role="img" aria-labelledby="t d" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="t">Figure 3. The outbound path (WS3b)</title>
+<desc id="d">A worker session on the left, external services on the right. The worker can read from the Git host and package registries. Direct push, deploy, send and spend routes are blocked because no credential for them is reachable from the agent. Those actions go only through a gated wrapper, which holds the only credentials and checks an owner-created approval record naming the repo, the action and the target. Inside the worker, only Bash commands run in the OS sandbox; file tools, web fetch, hooks and local MCP servers run outside it and are covered by permission deny rules and the guard hook.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2F4763"/></marker><marker id="arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7D5A1D"/></marker><marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2E7D4F"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#B42318"/></marker></defs>
+<rect width="720" height="640" fill="#FFFFFF"/>
+<text x="16" y="26" font-size="15" font-weight="700" fill="#2F4763" text-anchor="start">Reads go out directly. Writes go only through the gate.</text>
+<rect x="16" y="44" width="256" height="470" rx="12" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="30" y="70" font-size="16" font-weight="700" fill="#18273C" text-anchor="start">Worker session</text>
+<rect x="30" y="84" width="228" height="132" rx="8" fill="#FFFFFF" stroke="#7D5A1D" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="42" y="107" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Bash commands</text>
+<text x="42" y="129" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">inside the OS sandbox:</text>
+<text x="42" y="148" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">write only in the worktree,</text>
+<text x="42" y="167" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">network allowlist</text>
+<text x="42" y="202" font-size="14" font-weight="700" fill="#7D5A1D" text-anchor="start">the only part sandboxed</text>
+<rect x="30" y="230" width="228" height="150" rx="8" fill="#FFFFFF" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="42" y="253" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">File tools, web fetch,</text>
+<text x="42" y="273" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">hooks, local MCP servers</text>
+<text x="42" y="296" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">outside the sandbox;</text>
+<text x="42" y="315" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">covered by permission</text>
+<text x="42" y="334" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">deny rules and the</text>
+<text x="42" y="353" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">guard hook</text>
+<rect x="30" y="400" width="228" height="70" rx="8" fill="#FBF7EC" stroke="#7D5A1D" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="42" y="423" font-size="14" font-weight="700" fill="#18273C" text-anchor="start">Holds no push, deploy,</text>
+<text x="42" y="442" font-size="14" font-weight="700" fill="#18273C" text-anchor="start">mail or payment credential</text>
+<rect x="520" y="52" width="184" height="56" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="534" y="76" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Git host</text>
+<text x="534" y="97" font-size="14" font-weight="400" fill="#7D5A1D" text-anchor="start">read; push via the gate</text>
+<rect x="520" y="122" width="184" height="56" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="534" y="146" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Package registries</text>
+<text x="534" y="167" font-size="14" font-weight="400" fill="#2E7D4F" text-anchor="start">read only</text>
+<rect x="520" y="262" width="184" height="56" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="534" y="286" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Hosting API</text>
+<text x="534" y="307" font-size="14" font-weight="400" fill="#7D5A1D" text-anchor="start">deploy via the gate</text>
+<rect x="520" y="334" width="184" height="56" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="534" y="358" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Email and SMS</text>
+<text x="534" y="379" font-size="14" font-weight="400" fill="#7D5A1D" text-anchor="start">send via the gate</text>
+<rect x="520" y="406" width="184" height="56" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="534" y="430" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Payments</text>
+<text x="534" y="451" font-size="14" font-weight="400" fill="#7D5A1D" text-anchor="start">spend via the gate</text>
+<line x1="272" y1="80" x2="518" y2="80" stroke="#2E7D4F" stroke-width="2" marker-end="url(#arrow-green)"/>
+<text x="296" y="72" font-size="14" font-weight="400" fill="#2E7D4F" text-anchor="start">read: clone, fetch</text>
+<line x1="272" y1="150" x2="518" y2="150" stroke="#2E7D4F" stroke-width="2" marker-end="url(#arrow-green)"/>
+<text x="296" y="142" font-size="14" font-weight="400" fill="#2E7D4F" text-anchor="start">read: install packages</text>
+<line x1="272" y1="196" x2="424" y2="196" stroke="#B42318" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="438" cy="196" r="11" fill="#FFFFFF" stroke="#B42318" stroke-width="2"/>
+<path d="M433.05 191.05 L442.95 200.95 M442.95 191.05 L433.05 200.95" stroke="#B42318" stroke-width="2.4" stroke-linecap="round"/>
+<text x="296" y="222" font-size="14" font-weight="700" fill="#B42318" text-anchor="start">direct writes blocked:</text>
+<text x="296" y="242" font-size="14" font-weight="400" fill="#B42318" text-anchor="start">no credential reachable</text>
+<rect x="300" y="270" width="180" height="150" rx="10" fill="#060B13" stroke="#D4A94F" stroke-width="2"/>
+<text x="390.0" y="300" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Gated wrapper</text>
+<text x="390.0" y="326" font-size="14" font-weight="400" fill="#D4A94F" text-anchor="middle">holds the only</text>
+<text x="390.0" y="345" font-size="14" font-weight="400" fill="#D4A94F" text-anchor="middle">write credentials;</text>
+<text x="390.0" y="364" font-size="14" font-weight="400" fill="#D4A94F" text-anchor="middle">checks the record,</text>
+<text x="390.0" y="383" font-size="14" font-weight="400" fill="#D4A94F" text-anchor="middle">then acts</text>
+<line x1="272" y1="345" x2="298" y2="345" stroke="#7D5A1D" stroke-width="2" marker-end="url(#arrow-accent)"/>
+<text x="276" y="334" font-size="14" font-weight="700" fill="#7D5A1D" text-anchor="start">ask</text>
+<path d="M 480 288 C 504 288, 500 96, 518 96" fill="none" stroke="#7D5A1D" stroke-width="2" marker-end="url(#arrow-accent)"/>
+<line x1="480" y1="316" x2="518" y2="290" stroke="#7D5A1D" stroke-width="2" marker-end="url(#arrow-accent)"/>
+<line x1="480" y1="350" x2="518" y2="362" stroke="#7D5A1D" stroke-width="2" marker-end="url(#arrow-accent)"/>
+<line x1="480" y1="384" x2="518" y2="434" stroke="#7D5A1D" stroke-width="2" marker-end="url(#arrow-accent)"/>
+<rect x="300" y="446" width="180" height="68" rx="8" fill="#FBF7EC" stroke="#7D5A1D" stroke-width="1.5"/>
+<text x="390" y="468" font-size="14" font-weight="700" fill="#18273C" text-anchor="middle">Owner-created record</text>
+<text x="390" y="487" font-size="14" font-weight="700" fill="#18273C" text-anchor="middle">repo · action · target</text>
+<line x1="390" y1="446" x2="390" y2="422" stroke="#7D5A1D" stroke-width="2" marker-end="url(#arrow-accent)"/>
+<rect x="16" y="534" width="688" height="92" rx="8" fill="#FFFFFF" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="30" y="558" font-size="14" font-weight="400" fill="#18273C" text-anchor="start">A hook that blocks raw git push or curl with a POST body is defense in depth.</text>
+<text x="30" y="580" font-size="14" font-weight="400" fill="#18273C" text-anchor="start">Python or Node can make the same request. The missing credential is the control.</text>
+<text x="30" y="602" font-size="14" font-weight="400" fill="#18273C" text-anchor="start">Status today: the gate and fixed-action credentials are Planned (WS3b-1, WS3b-2).</text>
+</svg>

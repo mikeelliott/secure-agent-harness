@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1032" viewBox="0 0 720 1032" role="img" aria-labelledby="t d" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="t">Figure 4. How the blueprint fits our current harness</title>
+<desc id="d">Our current harness with the new controls overlaid, each marked with its status from section 7 of the white paper. The owner works in one window; an orchestrator session briefs worker sessions, one per repo. Implemented: deploy approvals made outside the agent, in the owner's Terminal, and their use log; the deploy gate with its served-build check; a push tool that refuses force pushes; a credential wrapper that injects keys per command; a scheduled secret sweep; the Codex sandbox in workspace-write. The shared rules block and scheduled backups exist today but have no row in the table, so they are marked Not rated. Planned: approvals and logs moved outside all repos with a hash chain, the security rules in the shared block, managed settings with a guard hook, the Claude Code shell sandbox, MCP inventory and pins, the review step, a threat model per repo, gated wrappers for push, send and spend, fixed-action credential wrappers with redacted output, and secret scanning in pre-commit and CI.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2F4763"/></marker><marker id="arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7D5A1D"/></marker><marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2E7D4F"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#B42318"/></marker></defs>
+<rect width="720" height="1032" fill="#FFFFFF"/>
+<text x="16" y="26" font-size="15" font-weight="700" fill="#2F4763" text-anchor="start">Today, with the new controls overlaid</text>
+<rect x="330" y="10" width="110" height="24" rx="12" fill="#E8F3EC" stroke="#2E7D4F" stroke-width="1.3"/>
+<text x="385.0" y="27" font-size="14" font-weight="700" fill="#1E5E3A" text-anchor="middle">Implemented</text>
+<rect x="450" y="10" width="77" height="24" rx="12" fill="#FBF7EC" stroke="#7D5A1D" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="488.5" y="27" font-size="14" font-weight="700" fill="#7D5A1D" text-anchor="middle">Planned</text>
+<rect x="537" y="10" width="94" height="24" rx="12" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.3"/>
+<text x="584.0" y="27" font-size="14" font-weight="700" fill="#2F4763" text-anchor="middle">Not rated</text>
+<rect x="16" y="50" width="210" height="64" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="28" y="75" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Owner</text>
+<text x="28" y="97" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">one window, decisions only</text>
+<rect x="266" y="50" width="438" height="70" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="278" y="75" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Deploy approval in the owner's Terminal</text>
+<text x="278" y="102" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">approval made outside the agent</text>
+<rect x="582" y="85" width="110" height="24" rx="12" fill="#E8F3EC" stroke="#2E7D4F" stroke-width="1.3"/>
+<text x="637.0" y="102" font-size="14" font-weight="700" fill="#1E5E3A" text-anchor="middle">Implemented</text>
+<line x1="226" y1="82" x2="264" y2="82" stroke="#2F4763" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="16" y="150" width="210" height="64" rx="8" fill="#060B13" stroke="#D4A94F" stroke-width="2"/>
+<text x="28" y="175" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">Orchestrator session</text>
+<text x="28" y="197" font-size="14" font-weight="400" fill="#D4A94F" text-anchor="start">plans; writes no product code</text>
+<line x1="121" y1="114" x2="121" y2="148" stroke="#2F4763" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="485" y1="120" x2="485" y2="140" stroke="#2F4763" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="266" y="142" width="438" height="130" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="278" y="167" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Approval records and logs</text>
+<text x="278" y="194" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">deploy approvals and their use log</text>
+<rect x="582" y="177" width="110" height="24" rx="12" fill="#E8F3EC" stroke="#2E7D4F" stroke-width="1.3"/>
+<text x="637.0" y="194" font-size="14" font-weight="700" fill="#1E5E3A" text-anchor="middle">Implemented</text>
+<text x="278" y="224" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">outside all repos, agents read only,</text>
+<rect x="615" y="207" width="77" height="24" rx="12" fill="#FBF7EC" stroke="#7D5A1D" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="653.5" y="224" font-size="14" font-weight="700" fill="#7D5A1D" text-anchor="middle">Planned</text>
+<text x="278" y="254" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">hash-chained, verify-log (WS2b-1)</text>
+<line x1="121" y1="214" x2="121" y2="288" stroke="#2F4763" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="130" y="256" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">written briefs</text>
+<rect x="16" y="290" width="688" height="100" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="28" y="315" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Shared rules block, the same in every repo</text>
+<text x="28" y="342" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">the block itself, in use today</text>
+<rect x="598" y="325" width="94" height="24" rx="12" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.3"/>
+<text x="645.0" y="342" font-size="14" font-weight="700" fill="#2F4763" text-anchor="middle">Not rated</text>
+<text x="28" y="372" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">security rules 10 to 14 (WS10)</text>
+<rect x="615" y="355" width="77" height="24" rx="12" fill="#FBF7EC" stroke="#7D5A1D" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="653.5" y="372" font-size="14" font-weight="700" fill="#7D5A1D" text-anchor="middle">Planned</text>
+<rect x="16" y="406" width="688" height="70" rx="8" fill="#FBF7EC" stroke="#7D5A1D" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="28" y="431" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Managed settings and a guard hook, failing closed</text>
+<text x="28" y="458" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">agents can't loosen their own fence (WS2b-2)</text>
+<rect x="615" y="441" width="77" height="24" rx="12" fill="#FBF7EC" stroke="#7D5A1D" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="653.5" y="458" font-size="14" font-weight="700" fill="#7D5A1D" text-anchor="middle">Planned</text>
+<rect x="16" y="492" width="688" height="250" rx="12" fill="#FFFFFF" stroke="#7D5A1D" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="28" y="517" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Shell sandbox around each worker</text>
+<text x="28" y="542" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">Claude Code (WS2)</text>
+<rect x="180" y="525" width="77" height="24" rx="12" fill="#FBF7EC" stroke="#7D5A1D" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="218.5" y="542" font-size="14" font-weight="700" fill="#7D5A1D" text-anchor="middle">Planned</text>
+<text x="300" y="542" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">Codex, workspace-write</text>
+<rect x="480" y="525" width="110" height="24" rx="12" fill="#E8F3EC" stroke="#2E7D4F" stroke-width="1.3"/>
+<text x="535.0" y="542" font-size="14" font-weight="700" fill="#1E5E3A" text-anchor="middle">Implemented</text>
+<rect x="28" y="560" width="214" height="56" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="40" y="584" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Worker: website</text>
+<text x="40" y="605" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">its own repo</text>
+<rect x="254" y="560" width="214" height="56" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="266" y="584" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Worker: client system</text>
+<text x="266" y="605" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">its own repo</text>
+<rect x="480" y="560" width="214" height="56" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="492" y="584" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Worker: rules and tooling</text>
+<text x="492" y="605" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">its own repo</text>
+<rect x="28" y="628" width="664" height="100" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="40" y="653" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">In every worker session</text>
+<text x="40" y="680" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">MCP inventory and pins (WS4); review step (WS5)</text>
+<rect x="603" y="663" width="77" height="24" rx="12" fill="#FBF7EC" stroke="#7D5A1D" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="641.5" y="680" font-size="14" font-weight="700" fill="#7D5A1D" text-anchor="middle">Planned</text>
+<text x="40" y="710" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">threat model per repo (WS3, WS3b-4)</text>
+<rect x="603" y="693" width="77" height="24" rx="12" fill="#FBF7EC" stroke="#7D5A1D" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="641.5" y="710" font-size="14" font-weight="700" fill="#7D5A1D" text-anchor="middle">Planned</text>
+<line x1="126" y1="742" x2="126" y2="770" stroke="#2F4763" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="360" y1="742" x2="360" y2="770" stroke="#2F4763" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="594" y1="742" x2="594" y2="770" stroke="#2F4763" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="16" y="772" width="220" height="100" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="28" y="797" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Deploy gate</text>
+<text x="28" y="824" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">+ served-build check</text>
+<rect x="114" y="837" width="110" height="24" rx="12" fill="#E8F3EC" stroke="#2E7D4F" stroke-width="1.3"/>
+<text x="169.0" y="854" font-size="14" font-weight="700" fill="#1E5E3A" text-anchor="middle">Implemented</text>
+<rect x="250" y="772" width="220" height="100" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="262" y="797" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Push tool</text>
+<text x="262" y="824" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">no force pushes</text>
+<rect x="348" y="837" width="110" height="24" rx="12" fill="#E8F3EC" stroke="#2E7D4F" stroke-width="1.3"/>
+<text x="403.0" y="854" font-size="14" font-weight="700" fill="#1E5E3A" text-anchor="middle">Implemented</text>
+<rect x="484" y="772" width="220" height="100" rx="8" fill="#FBF7EC" stroke="#7D5A1D" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="496" y="797" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Gated wrappers</text>
+<text x="496" y="824" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">push, send, spend (WS3b-1)</text>
+<rect x="615" y="837" width="77" height="24" rx="12" fill="#FBF7EC" stroke="#7D5A1D" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="653.5" y="854" font-size="14" font-weight="700" fill="#7D5A1D" text-anchor="middle">Planned</text>
+<rect x="16" y="888" width="336" height="100" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="28" y="913" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Credential wrapper (WS3b-2)</text>
+<text x="28" y="940" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">keys per command</text>
+<rect x="230" y="923" width="110" height="24" rx="12" fill="#E8F3EC" stroke="#2E7D4F" stroke-width="1.3"/>
+<text x="285.0" y="940" font-size="14" font-weight="700" fill="#1E5E3A" text-anchor="middle">Implemented</text>
+<text x="28" y="970" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">fixed actions, redaction</text>
+<rect x="263" y="953" width="77" height="24" rx="12" fill="#FBF7EC" stroke="#7D5A1D" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="301.5" y="970" font-size="14" font-weight="700" fill="#7D5A1D" text-anchor="middle">Planned</text>
+<rect x="368" y="888" width="336" height="130" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="380" y="913" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">Scheduled jobs and scans</text>
+<text x="380" y="940" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">secret sweep</text>
+<rect x="582" y="923" width="110" height="24" rx="12" fill="#E8F3EC" stroke="#2E7D4F" stroke-width="1.3"/>
+<text x="637.0" y="940" font-size="14" font-weight="700" fill="#1E5E3A" text-anchor="middle">Implemented</text>
+<text x="380" y="970" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">backups</text>
+<rect x="598" y="953" width="94" height="24" rx="12" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.3"/>
+<text x="645.0" y="970" font-size="14" font-weight="700" fill="#2F4763" text-anchor="middle">Not rated</text>
+<text x="380" y="1000" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">pre-commit + CI (WS3b-3)</text>
+<rect x="615" y="983" width="77" height="24" rx="12" fill="#FBF7EC" stroke="#7D5A1D" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="653.5" y="1000" font-size="14" font-weight="700" fill="#7D5A1D" text-anchor="middle">Planned</text>
+</svg>

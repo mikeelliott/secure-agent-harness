@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="566" viewBox="0 0 720 566" role="img" aria-labelledby="t d" font-family="Geist, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="t">Figure 1. The blueprint at a glance</title>
+<desc id="d">The AI coding agent sits at the centre. Ten boxes surround it, one per layer of the blueprint, each with one line on what the layer stops. Left: 3.1 isolation, 3.2 authority and approvals, 3.3 untrusted input, 3.4 tool and MCP least privilege, 3.5 secrets. Right: 3.6 verification, 3.7 release, 3.8 observability and audit, 3.9 cost controls, and 3.10 the controls that make the others hold, highlighted.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2F4763"/></marker><marker id="arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7D5A1D"/></marker><marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2E7D4F"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#B42318"/></marker></defs>
+<rect width="720" height="566" fill="#FFFFFF"/>
+<text x="16" y="26" font-size="15" font-weight="700" fill="#2F4763" text-anchor="start">Each layer, and what it stops</text>
+<rect x="16" y="44" width="258" height="86" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="28" y="70" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">3.1  Isolation</text>
+<text x="28" y="94" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">Stray writes, and data leaving</text>
+<text x="28" y="113" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">through the shell</text>
+<line x1="274" y1="87.0" x2="289" y2="87.0" stroke="#B6C3D4" stroke-width="1.4"/>
+<rect x="16" y="142" width="258" height="86" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="28" y="168" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">3.2  Authority and approvals</text>
+<text x="28" y="192" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">Push, deploy, send or spend</text>
+<text x="28" y="211" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">without an owner record</text>
+<line x1="274" y1="185.0" x2="289" y2="185.0" stroke="#B6C3D4" stroke-width="1.4"/>
+<rect x="16" y="240" width="258" height="86" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="28" y="266" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">3.3  Untrusted input</text>
+<text x="28" y="290" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">Planted text acting as an</text>
+<text x="28" y="309" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">instruction or an approval</text>
+<line x1="274" y1="283.0" x2="289" y2="283.0" stroke="#B6C3D4" stroke-width="1.4"/>
+<rect x="16" y="338" width="258" height="86" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="28" y="364" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">3.4  Tool and MCP least privilege</text>
+<text x="28" y="388" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">Reach the task doesn't need;</text>
+<text x="28" y="407" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">servers that change under you</text>
+<line x1="274" y1="381.0" x2="289" y2="381.0" stroke="#B6C3D4" stroke-width="1.4"/>
+<rect x="16" y="436" width="258" height="86" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="28" y="462" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">3.5  Secrets</text>
+<text x="28" y="486" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">Keys in Git, or readable</text>
+<text x="28" y="505" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">by the agent</text>
+<line x1="274" y1="479.0" x2="289" y2="479.0" stroke="#B6C3D4" stroke-width="1.4"/>
+<rect x="446" y="44" width="258" height="86" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="458" y="70" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">3.6  Verification</text>
+<text x="458" y="94" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">Hollow tests and a</text>
+<text x="458" y="113" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">false "done"</text>
+<line x1="446" y1="87.0" x2="431" y2="87.0" stroke="#B6C3D4" stroke-width="1.4"/>
+<rect x="446" y="142" width="258" height="86" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="458" y="168" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">3.7  Release</text>
+<text x="458" y="192" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">A deploy with no way back,</text>
+<text x="458" y="211" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">or one that never landed</text>
+<line x1="446" y1="185.0" x2="431" y2="185.0" stroke="#B6C3D4" stroke-width="1.4"/>
+<rect x="446" y="240" width="258" height="86" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="458" y="266" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">3.8  Observability and audit</text>
+<text x="458" y="290" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">No record of what was touched</text>
+<text x="458" y="309" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">or who allowed it</text>
+<line x1="446" y1="283.0" x2="431" y2="283.0" stroke="#B6C3D4" stroke-width="1.4"/>
+<rect x="446" y="338" width="258" height="86" rx="8" fill="#F7F8FA" stroke="#B6C3D4" stroke-width="1.5"/>
+<text x="458" y="364" font-size="15" font-weight="700" fill="#18273C" text-anchor="start">3.9  Cost controls</text>
+<text x="458" y="388" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">Unbudgeted model calls</text>
+<text x="458" y="407" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">and unmeasured spend</text>
+<line x1="446" y1="381.0" x2="431" y2="381.0" stroke="#B6C3D4" stroke-width="1.4"/>
+<rect x="446" y="436" width="258" height="86" rx="8" fill="#FBF7EC" stroke="#D4A94F" stroke-width="2.2"/>
+<text x="458" y="462" font-size="15" font-weight="700" fill="#7D5A1D" text-anchor="start">3.10  What makes the others hold</text>
+<text x="458" y="486" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">Loosened settings, forged</text>
+<text x="458" y="505" font-size="14" font-weight="400" fill="#2F4763" text-anchor="start">records, direct outbound routes</text>
+<line x1="446" y1="479.0" x2="431" y2="479.0" stroke="#B6C3D4" stroke-width="1.4"/>
+<rect x="289" y="44" width="142" height="478" rx="12" fill="#060B13" stroke="#D4A94F" stroke-width="2"/>
+<text x="360.0" y="233.0" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">AI coding</text>
+<text x="360.0" y="257.0" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">agent</text>
+<text x="360.0" y="295.0" font-size="14" font-weight="400" fill="#D4A94F" text-anchor="middle">decides what</text>
+<text x="360.0" y="314.0" font-size="14" font-weight="400" fill="#D4A94F" text-anchor="middle">to try</text>
+<text x="360" y="548" font-size="15" font-weight="700" fill="#18273C" text-anchor="middle">The model decides what to try. The harness decides what's possible.</text>
+</svg>
